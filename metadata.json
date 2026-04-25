@@ -1,0 +1,6 @@
+{
+  "name": "ClayAccount",
+  "description": "A professional, Claymorphism-styled accounting and POS (Cashier) system. Features real-time sales tracking, inventory management, and beautiful financial reporting.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
